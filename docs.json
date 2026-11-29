@@ -1,0 +1,10 @@
+{
+  "name": "OneGTMLab.SamCrmCoverage",
+  "description": ".NET library and dotnet tool: how much of your serviceable market is already in your CRM per segment, with the gap and a target coverage you set.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}

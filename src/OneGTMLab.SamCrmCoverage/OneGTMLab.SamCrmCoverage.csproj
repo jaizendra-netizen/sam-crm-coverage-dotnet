@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>samcover</ToolCommandName>
+    <PackageId>OneGTMLab.SamCrmCoverage</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>OneGTMLab</Authors>
+    <Company>OneGTMLab</Company>
+    <Description>CRM coverage of a serviceable addressable market from a CSV of segments: accounts you could serve versus accounts already in your CRM, the gap per segment and the accounts still missing to reach a coverage target you set. .NET library and the samcover command. Offline, no dependencies.</Description>
+    <PackageTags>serviceable-addressable-market;sam;crm;coverage;gtm;onegtmlab</PackageTags>
+    <PackageProjectUrl>https://www.onegtmlab.dev/glossary/serviceable-addressable-market</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/jaizendra-netizen/sam-crm-coverage-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright (c) 2026 OneGTMLab</Copyright>
+  </PropertyGroup>
+  <ItemGroup><None Include="..\..\README.md" Pack="true" PackagePath="\" /></ItemGroup>
+</Project>
